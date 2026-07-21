@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm voidx77s 👋</h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=voidx77s&color=blueviolet&style=flat" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=voidx77s&color=000000&style=for-the-badge" alt="Profile views"/>
 </p>
 
 ## 👤 About Me
@@ -11,6 +11,17 @@
 - 🔥 **Age:** 19 years old
 - 🚀 **Currently focused on:** Back-End & Front-End Development
 - 🔧 **Also working with:** C#, C++ & Lua Development
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Lua-000000?style=for-the-badge&logo=lua&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white"/>
+</p>
 
 ---
 
@@ -60,8 +71,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=voidx77s&show_icons=true&theme=radical" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=voidx77s&theme=radical" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=voidx77s&show_icons=true&hide_border=true&bg_color=00000000&title_color=ffffff&icon_color=ffffff&text_color=ffffff" width="48%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=voidx77s&hide_border=true&background=00000000&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff" width="48%"/>
 </p>
 
 ---
