@@ -2,7 +2,7 @@
 
 ### 👤 About Me
 
-- 📫 How to reach me: **Discord (@cristianor0naldo)**
+- 📫 How to reach me: **Discord (@kwkdasiwuddn_)**
 - 🌍 Location: **PT**
 - 🔥 Age: **19y**
 
